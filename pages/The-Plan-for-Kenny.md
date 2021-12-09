@@ -1,1 +1,6 @@
-<insert plan for revamping Kenny>
+
+# Mechanical Design
+## Arm
+
+
+Cable reel is actuated as well. 
