@@ -1,4 +1,4 @@
 <insert pictures and part numbers of original kenny>
 
 
-[[/images/Kenny_guts.png|alt=oldelectronics]]
+<img src="images/Kenny_guts.jpg">
