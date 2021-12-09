@@ -1,1 +1,0 @@
-<insert pictures and part numbers of original kenny>
