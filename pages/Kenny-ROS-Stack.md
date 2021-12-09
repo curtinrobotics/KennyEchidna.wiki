@@ -1,4 +1,8 @@
-<insert Kenny ROS stack info>
+## Design Structure/Ideology
+
+
+## Useful Commands
+Control Kenny through a gui `roslaunch kenny_control useGazebo:=True showSteeringPlugin:=True `
 
 ## Navigation
 
@@ -8,6 +12,12 @@ Current solution, two large wheels with 2 casters to balance. Unable to simulate
 
 - [Gazebo Tracked Example](https://github.com/osrf/gazebo/blob/gazebo11/worlds/tracked_vehicle_simple.world)
     - Many links to simulate collision
+- [Simulating skid steering for tracked robot](https://answers.gazebosim.org/question/5476/parameters-for-a-skid-steeringsimulated-tracked-robot-use-of-the-fdir1-tag/)
+
+## Hardware Abstraction Layer
+CAN Packages
+- http://wiki.ros.org/socketcan_interface
+- https://github.com/ros-industrial/ros_canopen
 
 ## Useful Robot Stacks
 - Slate Robotics TR1
