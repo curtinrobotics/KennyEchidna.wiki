@@ -5,4 +5,4 @@ Kenny is a 1980's bomb disposal robot that the Curtin Robotics Club is renovatin
 
 [[/images/Kenny.png|alt=YellowRobot]]
 
-![Yellow Robot](/images/Kenny.png | width=100)
+<img src="/images/Kenny.png" width="100">
