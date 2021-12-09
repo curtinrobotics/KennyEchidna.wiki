@@ -1,0 +1,14 @@
+digraph G {
+"base_link" -> "reel";
+"base_link" -> "base_footprint";
+"camera_pan" -> "camera_tilt_block";
+"arm_link1" -> "camera_pan";
+"base_link" -> "inertial_link";
+"base_link" -> "wheel_left";
+"base_link" -> "wheel_right";
+"camera_tilt_block" -> "camera_tilt_holder";
+"reel" -> "arm_link1";
+"arm_link1" -> "arm_link2";
+"arm_link2" -> "arm_link3";
+"base_link";
+}
