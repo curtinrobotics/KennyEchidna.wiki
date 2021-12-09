@@ -1,10 +1,12 @@
-## Design Structure/Ideology
+# Overview
 
+## Structure
+One launch file for all base nodes (state publishers, robot description, etc.). Additional launch file for all control nodes, spawns all joint controllers, allows steering, etc.
 
 ## Useful Commands
 Control Kenny through a gui `roslaunch kenny_control useGazebo:=True showSteeringPlugin:=True `
 
-## Navigation
+# Navigation
 
 
 ## Simulating Tracks
@@ -14,12 +16,18 @@ Current solution, two large wheels with 2 casters to balance. Unable to simulate
     - Many links to simulate collision
 - [Simulating skid steering for tracked robot](https://answers.gazebosim.org/question/5476/parameters-for-a-skid-steeringsimulated-tracked-robot-use-of-the-fdir1-tag/)
 
-## Hardware Abstraction Layer
+# Manipulation
+MoveIt
+- [MoveIt Quickstart](http://docs.ros.org/melodic/api/moveit_tutorials/html/doc/quickstart_in_rviz/quickstart_in_rviz_tutorial.html)
+- [MoveIt Documentation](http://docs.ros.org/kinetic/api/moveit_tutorials/html/doc/urdf_srdf/urdf_srdf_tutorial.html)
+- [MoveIt Config Assistant](http://docs.ros.org/hydro/api/moveit_setup_assistant/html/doc/tutorial.html) -- for Hydro?
+
+# Hardware Interface
 CAN Packages
 - http://wiki.ros.org/socketcan_interface
 - https://github.com/ros-industrial/ros_canopen
 
-## Useful Robot Stacks
+# Other/Reference Robot Stacks
 - Slate Robotics TR1
     - https://www.slaterobotics.com/blog/5abd8a1ed4442a651de5cb5b/how-to-implement-ros_control-on-a-custom-robot
     - https://github.com/SlateRobotics
