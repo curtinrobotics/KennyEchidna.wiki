@@ -5,13 +5,15 @@ One launch file for all base nodes (state publishers, robot description, etc.). 
 
 Additional launch file for all control nodes, spawns all joint controllers, allows steering, etc.
 
-### Useful Commands
+### Useful Commands - *ROS1*
 Initialise Kenny state publisher and robot description: `roslaunch kenny_control setup.launch useGazebo:=False showSteeringPlugin:=False`
 
 Steerable Kenny: `roslaunch kenny_control controller_spawner.launch`
 
 ## Navigation
 
+### ROS2 Migration
+- https://automaticaddison.com/how-to-simulate-a-robot-using-gazebo-and-ros-2/
 
 ### Simulating Tracks
 Current solution, two large wheels with 2 casters to balance. Unable to simulate the tracks well, but is good enough for control and teleoperation purposes. 
@@ -25,13 +27,21 @@ Current solution, two large wheels with 2 casters to balance. Unable to simulate
 The joints of Kenny's arm are labelled as:
 <img src="images/arm-labelled-links.png" width="300">
 
+
 MoveIt
 
 - [MoveIt Quickstart](http://docs.ros.org/melodic/api/moveit_tutorials/html/doc/quickstart_in_rviz/quickstart_in_rviz_tutorial.html)
 - [MoveIt Documentation](http://docs.ros.org/kinetic/api/moveit_tutorials/html/doc/urdf_srdf/urdf_srdf_tutorial.html)
 - [MoveIt Config Assistant](http://docs.ros.org/hydro/api/moveit_setup_assistant/html/doc/tutorial.html) -- for Hydro?
 
+
+*ROS2* - [MoveGroup Node](https://moveit.picknik.ai/galactic/doc/concepts/move_group.html)
+
 ## Hardware Interface
+
+ROS2 Control Package
+- http://control.ros.org/
+- http://control.ros.org/resources/presentations/2021-10_ROS_World_2021-ros2_control_The_future_of_ros_control.pdf
 
 CAN Packages
 - http://wiki.ros.org/socketcan_interface
