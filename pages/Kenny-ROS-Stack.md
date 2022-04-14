@@ -10,6 +10,9 @@ Initialise Kenny state publisher and robot description: `roslaunch kenny_control
 
 Steerable Kenny: `roslaunch kenny_control controller_spawner.launch`
 
+## Control
+https://github.com/BorgesJVT/ros2_control_demos/tree/demo_diff_drive_controller
+
 ## Navigation
 
 ### ROS2 Migration
