@@ -70,3 +70,5 @@ CAN Packages
   - _slam
   - _teleop
     - _teleop_key.launch: launches teleop node (python script w/out .py extension)
+- MecanumBot
+  - https://github.com/deborggraever/ros2-mecanum-bot
