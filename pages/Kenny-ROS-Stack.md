@@ -15,6 +15,7 @@ Steerable Kenny: `roslaunch kenny_control controller_spawner.launch`
 
 ## Control
 https://github.com/BorgesJVT/ros2_control_demos/tree/demo_diff_drive_controller
+https://github.com/ros-controls/ros2_control_demos
 
 https://roboticsbackend.com/create-a-ros-driver-package-introduction-what-is-a-ros-wrapper-1-4/
 
