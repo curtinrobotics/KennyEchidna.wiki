@@ -73,3 +73,5 @@ CAN Packages
     - _teleop_key.launch: launches teleop node (python script w/out .py extension)
 - MecanumBot
   - https://github.com/deborggraever/ros2-mecanum-bot
+- RazorBotz (NASA Lunarbotics/Robot Mining Competition Team)
+  - https://github.com/Razorbotz/ROS2 -- also using a SparkMax controller (with CAN?)
